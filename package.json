@@ -1,0 +1,65 @@
+{
+  "name": "linux-kernel-names",
+  "version": "1.0.0",
+  "description": "Query, parse, and map historical Linux kernel version codenames from official source archives",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luandev/linux-kernel-names.git"
+  },
+  "bugs": {
+    "url": "https://github.com/luandev/linux-kernel-names/issues"
+  },
+  "homepage": "https://github.com/luandev/linux-kernel-names#readme",
+  "keywords": [
+    "linux",
+    "kernel",
+    "codename",
+    "makefile",
+    "torvalds"
+  ],
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "main": "./src/index.js",
+  "bin": {
+    "linux-kernel-names": "./src/cli.js"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage \"test/**/*.test.js\"",
+    "lint": "eslint src test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "release": "semantic-release"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "@eslint/js": "^9.28.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/github": "^11.0.3",
+    "@semantic-release/npm": "^12.0.2",
+    "@types/node": "^22.15.29",
+    "eslint": "^9.28.0",
+    "globals": "^16.2.0",
+    "prettier": "^3.5.3",
+    "semantic-release": "^24.2.5"
+  }
+}
